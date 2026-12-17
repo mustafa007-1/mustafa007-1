@@ -112,6 +112,7 @@ class MustafaWaheed:
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**VELOQ (web portfolio)**](https://github.com/mustafa007-1/Veloq-Web) | Digital agency website and portfolio of the 5 live sites I built (HU Consultants, Top Marketing, SquareUp, DigitX, Retro Roller), with a WhatsApp inquiry form; 23 tests | Vite · JavaScript · jsdom |
 | [**Swarm Intelligence Lab**](https://github.com/mustafa007-1/swarm-intelligence-lab) | Random search on Sphere, Rastrigin and Ackley, then PSO and ACO written from scratch, with experiments on inertia and pull strengths | Python · NumPy · Matplotlib |
 | [**PSO Path Planning**](https://github.com/mustafa007-1/swarm-pathplanningg-01-136232-101) | A delivery drone uses PSO to find the shortest building-free route across a seeded 20×20 city grid | Python · NumPy · pytest |
 | [**Computer Vision Labs**](https://github.com/mustafa007-1/Computer-Vision-Tasks) | 20 tasks: feature detection, RANSAC matching, homography, panoramas, SIFT alignment, classification, camera calibration, video analytics | Python · OpenCV |
