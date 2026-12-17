@@ -5,12 +5,13 @@
 
 <p align="center">
   <a href="https://github.com/mustafa007-1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Swarm+Intelligence+%E2%80%A2+Computer+Vision+%E2%80%A2+Deep+Learning;Building+an+AI+learning+platform+for+kids+with+dyslexia;PSO+%2F+GWO+for+wildfire+response+planning;Python+%7C+C%2B%2B+%7C+Kotlin+%7C+FastAPI+%7C+TensorFlow" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=7AA2F7&center=true&vCenter=true&width=640&lines=Swarm+Intelligence+%E2%80%A2+Computer+Vision+%E2%80%A2+Deep+Learning;Web+Development+Intern+%40+Codify+%E2%80%A2+React+%7C+Next.js;Building+an+AI+learning+platform+for+kids+with+dyslexia;PSO+%2F+GWO+for+wildfire+response+planning;Python+%7C+C%2B%2B+%7C+Kotlin+%7C+FastAPI+%7C+TensorFlow" alt="Typing intro"/>
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mustafa007-1&label=Profile%20views&color=7aa2f7&style=flat-square" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/mustafawaheed"><img src="https://img.shields.io/badge/LinkedIn-mustafawaheed-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/Mustafa_Waheed/"><img src="https://img.shields.io/badge/LeetCode-Mustafa__Waheed-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="https://www.hackerrank.com/profile/mustafawaheed781"><img src="https://img.shields.io/badge/HackerRank-mustafawaheed781-00EA64?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
   <img src="https://img.shields.io/badge/Based%20in-Islamabad%2C%20PK-24283b?style=flat-square&logo=googlemaps&logoColor=7aa2f7" alt="Islamabad"/>
@@ -26,6 +27,7 @@ class MustafaWaheed:
     university = "Bahria University, Islamabad"
     focus      = ["Swarm Intelligence", "Computer Vision", "Deep Learning", "Adaptive EdTech"]
     background = "Android / Kotlin developer turned AI engineer"
+    experience = "Web Development Intern, Codify Private Limited (Jun–Aug 2026)"
 
     def now(self):
         return {
@@ -37,6 +39,25 @@ class MustafaWaheed:
     def approach(self):
         return "Read the literature, write the spec, then build and test it properly."
 ```
+
+---
+
+### 💼 Experience
+
+**Web Development Intern · [Codify Private Limited](https://www.codify.pk)** · Rawalpindi, on-site · Jun – Aug 2026
+
+- Converted designs into responsive websites with HTML, CSS and JavaScript, including a custom two-handle range slider and a validated contact form.
+- Rebuilt a single-page site as a 7-page **Next.js** app with **React**, **TypeScript** and **Tailwind CSS**, using shared layout components and a reusable slider component.
+- Built client websites for a real-estate consultancy and a digital agency (Vite), with accessible mobile menus, SEO metadata and WhatsApp lead forms, deployed on **Vercel**.
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+</p>
 
 ---
 
@@ -95,7 +116,11 @@ class MustafaWaheed:
 | [**PSO Path Planning**](https://github.com/mustafa007-1/swarm-pathplanningg-01-136232-101) | A delivery drone uses PSO to find the shortest building-free route across a seeded 20×20 city grid | Python · NumPy · pytest |
 | [**Computer Vision Labs**](https://github.com/mustafa007-1/Computer-Vision-Tasks) | 20 tasks: feature detection, RANSAC matching, homography, panoramas, SIFT alignment, classification, camera calibration, video analytics | Python · OpenCV |
 | [**AQ-10 Screening App**](https://github.com/mustafa007-1/Autism-Detection-AI) | Autism-trait screening aid that combines the AQ-10 questionnaire with an age-routed soft-voting ensemble; 36 pytest tests | Streamlit · scikit-learn |
-| **LSTM CPU Scheduler** | Predicts CPU burst times with an LSTM to improve Shortest-Job-First scheduling | TensorFlow · Python |
+| [**LSTM CPU Scheduler (PCS-AI)**](https://github.com/mustafa007-1/PCS-AI) | Predicts CPU burst times with an LSTM for Shortest-Job-First scheduling; 45% lower average waiting time than FCFS and 31% lower than Round Robin on 30 synthetic workloads | PyTorch · SimPy · Streamlit |
+| [**PC Troubleshooter**](https://github.com/mustafa007-1/PC-Troubleshooter-AI) | Rule-based expert system that diagnoses PC faults with forward and backward chaining; 95 rules, 129 pytest tests | Python · Streamlit |
+| [**CartPole RL**](https://github.com/mustafa007-1/ReinformentLeaningAI) | Q-Learning, SARSA and DQN agents for CartPole; average test reward 477, 492 and 495 out of 500 | Python · Gymnasium · PyTorch |
+| [**EMOBOT**](https://github.com/mustafa007-1/EMOBOT) | Text chatbot built on the OpenAI API with a Streamlit interface; 23 pytest tests | Python · Streamlit |
+| [**Parallel & Distributed Computing Labs**](https://github.com/mustafa007-1/Parallel-Distributing-Computing-Tasks) | 35 lab tasks: pthreads, mutexes, condition variables, OpenMP, MPI and CUDA (shared-memory tiling, memory coalescing, atomics, streams, warp shuffles) | C++ · OpenMP · MPI · CUDA |
 | **RNN vs LSTM vs GRU** | Comparison of recurrent architectures on real-world time-series data | TensorFlow · Pandas |
 | **Tracker App** | Personal Android app for deliveries, rentees and garage rent, with reminders | Kotlin · Jetpack Compose · Room |
 | **C++ Calculator + Mini-Games** | Desktop calculator with a menu of four mini-games, including tic-tac-toe | C++ |
@@ -108,13 +133,14 @@ class MustafaWaheed:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,kotlin,androidstudio,tensorflow,flask,fastapi,django,mysql,docker,git,github,linux,vscode&perline=7&theme=dark" alt="Tech stack"/>
+    <img src="https://skillicons.dev/icons?i=python,cpp,kotlin,androidstudio,tensorflow,flask,fastapi,django,html,css,js,ts,react,nextjs,tailwind,vite,mysql,docker,vercel,git,github,linux,vscode&perline=8&theme=dark" alt="Tech stack"/>
   </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
@@ -185,8 +211,9 @@ class MustafaWaheed:
 ### 🤝 Let's connect
 
 <p align="center">
-  I'm open to collaborating on <b>swarm optimisation</b>, <b>computer vision</b> and <b>AI for accessible education</b>.<br/>
+  I'm open to collaborating on <b>swarm optimisation</b>, <b>computer vision</b>, <b>AI for accessible education</b> and <b>full-stack web apps</b>.<br/>
   Find me on
+  <a href="https://www.linkedin.com/in/mustafawaheed">LinkedIn</a> ·
   <a href="https://github.com/mustafa007-1">GitHub</a> ·
   <a href="https://leetcode.com/u/Mustafa_Waheed/">LeetCode</a> ·
   <a href="https://www.hackerrank.com/profile/mustafawaheed781">HackerRank</a>
