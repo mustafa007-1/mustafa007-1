@@ -112,6 +112,7 @@ class MustafaWaheed:
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Hivewreck**](https://github.com/mustafa007-1/gamedev) · [▶ play it](https://mustafa007-1.github.io/gamedev/) | First-person shooter for the Game Development course (team of 3, I led it): fight spiders and wasps across 3 levels and defeat the Hive Queen, right in the browser; 75 EditMode tests | Unity 6 · C# · WebGL |
 | [**VELOQ (web portfolio)**](https://github.com/mustafa007-1/Veloq-Web) | Digital agency website and portfolio of the 5 live sites I built (HU Consultants, Top Marketing, SquareUp, DigitX, Retro Roller), with a WhatsApp inquiry form; 23 tests | Vite · JavaScript · jsdom |
 | [**Swarm Intelligence Lab**](https://github.com/mustafa007-1/swarm-intelligence-lab) | Random search on Sphere, Rastrigin and Ackley, then PSO and ACO written from scratch, with experiments on inertia and pull strengths | Python · NumPy · Matplotlib |
 | [**PSO Path Planning**](https://github.com/mustafa007-1/swarm-pathplanningg-01-136232-101) | A delivery drone uses PSO to find the shortest building-free route across a seeded 20×20 city grid | Python · NumPy · pytest |
@@ -134,7 +135,7 @@ class MustafaWaheed:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,kotlin,androidstudio,tensorflow,flask,fastapi,django,html,css,js,ts,react,nextjs,tailwind,vite,mysql,docker,vercel,git,github,linux,vscode&perline=8&theme=dark" alt="Tech stack"/>
+    <img src="https://skillicons.dev/icons?i=python,cpp,cs,kotlin,androidstudio,tensorflow,flask,fastapi,django,html,css,js,ts,react,nextjs,tailwind,vite,mysql,unity,docker,vercel,git,github,linux,vscode&perline=8&theme=dark" alt="Tech stack"/>
   </a>
 </p>
 
