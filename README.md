@@ -97,11 +97,11 @@ class MustafaWaheed:
     </td>
     <td width="50%" valign="top">
       <h4>🛣️ RoadScan</h4>
-      Real-time road-damage detection and severity assessment from dashcam video. It uses <b>YOLO11</b> with ByteTrack so each defect is counted once, rates severity from a bird's-eye view, and geotags each detection. Trained on RDD2022 plus local Islamabad footage.<br/><br/>
+      Real-time road-damage detection and severity assessment from dashcam video. It uses <b>YOLO11</b> with ByteTrack so each defect is counted once, rates severity from a bird's-eye view, and geotags each detection. Fine-tuned on RDD2022 and UK potholes, and run end to end on real Islamabad drives.<br/><br/>
       <img src="https://img.shields.io/badge/YOLO11-111F68?style=flat-square&logo=ultralytics&logoColor=white"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/><br/>
-      <i>In progress</i>
+      <a href="https://github.com/mustafa007-1/roadscan">→ roadscan</a>
     </td>
   </tr>
 </table>
@@ -113,18 +113,20 @@ class MustafaWaheed:
 | Project | What it does | Stack |
 |---|---|---|
 | [**Hivewreck**](https://github.com/mustafa007-1/gamedev) · [▶ play it](https://mustafa007-1.github.io/gamedev/) | First-person shooter for the Game Development course (team of 3, I led it): fight spiders and wasps across 3 levels and defeat the Hive Queen, right in the browser; 75 EditMode tests | Unity 6 · C# · WebGL |
+| [**PakkaPata**](https://github.com/mustafa007-1/pakapatta) · [▶ open it](https://mustafa007-1.github.io/pakapatta/) | Map of homes for sale and rent in Islamabad and Rawalpindi that checks each housing society against the CDA and RDA approved and illegal lists; data refreshed daily | Python · MapLibre · Vite |
 | [**VELOQ (web portfolio)**](https://github.com/mustafa007-1/Veloq-Web) | Digital agency website and portfolio of the 5 live sites I built (HU Consultants, Top Marketing, SquareUp, DigitX, Retro Roller), with a WhatsApp inquiry form; 23 tests | Vite · JavaScript · jsdom |
 | [**Swarm Intelligence Lab**](https://github.com/mustafa007-1/swarm-intelligence-lab) | Random search on Sphere, Rastrigin and Ackley, then PSO and ACO written from scratch, with experiments on inertia and pull strengths | Python · NumPy · Matplotlib |
 | [**PSO Path Planning**](https://github.com/mustafa007-1/swarm-pathplanningg-01-136232-101) | A delivery drone uses PSO to find the shortest building-free route across a seeded 20×20 city grid | Python · NumPy · pytest |
-| [**Computer Vision Labs**](https://github.com/mustafa007-1/Computer-Vision-Tasks) | 20 tasks: feature detection, RANSAC matching, homography, panoramas, SIFT alignment, classification, camera calibration, video analytics | Python · OpenCV |
+| [**Computer Vision Labs**](https://github.com/mustafa007-1/Computer-Vision-Tasks) | 27 tasks: feature matching, homography, panoramas, SIFT alignment, classification, camera calibration, video analytics, stereo depth, Structure from Motion and object detection (YOLOv8n vs Faster R-CNN) | Python · OpenCV |
 | [**AQ-10 Screening App**](https://github.com/mustafa007-1/Autism-Detection-AI) | Autism-trait screening aid that combines the AQ-10 questionnaire with an age-routed soft-voting ensemble; 36 pytest tests | Streamlit · scikit-learn |
 | [**LSTM CPU Scheduler (PCS-AI)**](https://github.com/mustafa007-1/PCS-AI) | Predicts CPU burst times with an LSTM for Shortest-Job-First scheduling; 45% lower average waiting time than FCFS and 31% lower than Round Robin on 30 synthetic workloads | PyTorch · SimPy · Streamlit |
 | [**PC Troubleshooter**](https://github.com/mustafa007-1/PC-Troubleshooter-AI) | Rule-based expert system that diagnoses PC faults with forward and backward chaining; 95 rules, 129 pytest tests | Python · Streamlit |
 | [**CartPole RL**](https://github.com/mustafa007-1/ReinformentLeaningAI) | Q-Learning, SARSA and DQN agents for CartPole; average test reward 477, 492 and 495 out of 500 | Python · Gymnasium · PyTorch |
 | [**EMOBOT**](https://github.com/mustafa007-1/EMOBOT) | Text chatbot built on the OpenAI API with a Streamlit interface; 23 pytest tests | Python · Streamlit |
 | [**Parallel & Distributed Computing Labs**](https://github.com/mustafa007-1/Parallel-Distributing-Computing-Tasks) | 35 lab tasks: pthreads, mutexes, condition variables, OpenMP, MPI and CUDA (shared-memory tiling, memory coalescing, atomics, streams, warp shuffles) | C++ · OpenMP · MPI · CUDA |
+| [**Browser Grid**](https://github.com/mustafa007-1/Browser-Grid) | Volunteer computing in the browser: a coordinator splits jobs into tasks and sends them over WebSockets to laptops and phones on the LAN, which compute in Web Workers; live dashboard, fault tolerance, four scheduling policies; 38 tests | Node.js · WebSockets · Web Workers |
 | **RNN vs LSTM vs GRU** | Comparison of recurrent architectures on real-world time-series data | TensorFlow · Pandas |
-| **Tracker App** | Personal Android app for deliveries, rentees and garage rent, with reminders | Kotlin · Jetpack Compose · Room |
+| [**Tracker**](https://github.com/mustafa007-1/tracker-app) | Android assistant for reminders, calendar and expenses that understands English and Roman Urdu; works offline and keeps data on the phone | Kotlin · Jetpack Compose · Room |
 | **C++ Calculator + Mini-Games** | Desktop calculator with a menu of four mini-games, including tic-tac-toe | C++ |
 
 </details>
