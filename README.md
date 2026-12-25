@@ -127,6 +127,7 @@ class MustafaWaheed:
 | [**Parallel & Distributed Computing Labs**](https://github.com/mustafa007-1/Parallel-Distributing-Computing-Tasks) | 35 lab tasks: pthreads, mutexes, condition variables, OpenMP, MPI and CUDA (shared-memory tiling, memory coalescing, atomics, streams, warp shuffles) | C++ · OpenMP · MPI · CUDA |
 | [**Browser Grid**](https://github.com/mustafa007-1/Browser-Grid) | Volunteer computing in the browser: a coordinator splits jobs into tasks and sends them over WebSockets to laptops and phones on the LAN, which compute in Web Workers; live dashboard, fault tolerance, four scheduling policies; 38 tests | Node.js · WebSockets · Web Workers |
 | **RNN vs LSTM vs GRU** | Comparison of recurrent architectures on real-world time-series data | TensorFlow · Pandas |
+| [**Roman Urdu Parser**](https://github.com/mustafa007-1/roman-urdu-parser) | Open-source Kotlin library that finds dates, times and amounts of money in Roman Urdu and English text, such as "kal shaam sadhe 5 baje"; works offline, used in Tracker; 22 tests | Kotlin · JUnit · Gradle |
 | [**Tracker**](https://github.com/mustafa007-1/tracker-app) | Android assistant for reminders, calendar and expenses that understands English and Roman Urdu; works offline and keeps data on the phone | Kotlin · Jetpack Compose · Room |
 | **C++ Calculator + Mini-Games** | Desktop calculator with a menu of four mini-games, including tic-tac-toe | C++ |
 
